@@ -1,0 +1,117 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* BASE */
+body {
+    font-family: "Indie Flower", cursive;
+    background-color: black;
+    color: #73bc6f;
+}
+
+/* HEADER FIJO */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: black;
+    border-bottom: 1px dashed #73bc6f;
+    padding: 1rem;
+    z-index: 10;
+}
+
+header h1 {
+    font-size: 2rem;
+}
+
+/* MAIN (CONTENEDOR DE CONTENT + SIDEBAR) */
+main {
+    position: relative;
+    margin-top: 80px; /* espacio real para el header */
+    padding: 2rem;
+}
+
+/* CONTENIDO PRINCIPAL */
+.content {
+    position: relative;
+    padding: 1.5rem;
+    border: 1px dashed #73bc6f;
+    margin-bottom: 1rem;
+}
+
+/* SIDEBAR (debajo del contenido)*/
+.sidebar {
+    position: relative;
+    margin-top: 1rem;
+    text-align: left;
+    margin-right: 2rem;
+    margin-left: auto;
+    width: fit-content;
+    padding: 1.3rem;
+    border: 1px dashed #73bc6f;
+}
+
+/* FEATURES (FLUJO NORMAL, NO POSITION) */
+.features {
+    margin: 4rem auto;
+    padding: 2rem;
+    border: 1px dashed #73bc6f;
+    text-align: center;
+}
+
+.features h2 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+}
+
+.feature {
+    margin-bottom: 2rem;
+}
+
+.feature button {
+    background-color: white;
+    color: black;
+    border-radius: 5px;
+    padding: 0.3rem 0.6rem;
+    border: none;
+}
+
+/* FOOTER (AL FINAL, NO FIJO) */
+footer {
+    margin-top: 4rem;
+    padding: 1rem;
+    border-top: 1px dashed #73bc6f;
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    header {
+        position:fixed;
+        text-align: center;
+    }
+
+    main {
+        padding: 1rem;
+    }
+
+    .content {
+        width: 100%;
+        margin-top: 2rem;
+    }
+
+    .sidebar {
+        width: 100%;
+        margin-top: 1rem;
+    }
+
+    .features {
+        margin: 2rem 1rem;
+    }
+
+    footer {
+        font-size: 0.9rem;
+    }
+}
